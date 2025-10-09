@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estudios Umbra - Experiencias Inmersivas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav class="carousel-nav">
+        <button class="nav-dot active" data-slide="0"></button>
+        <button class="nav-dot" data-slide="1"></button>
+        <button class="nav-dot" data-slide="2"></button>
+        <button class="nav-dot" data-slide="3"></button>
+    </nav>
+
+    <button class="carousel-arrow carousel-prev" id="prevSlide" style="display: none;">
+        <span>‹</span>
+    </button>
+    <button class="carousel-arrow carousel-next" id="nextSlide">
+        <span>›</span>
+    </button>
+
+    <div class="carousel-container" id="carouselContainer">
+        
+        <section class="carousel-slide active" data-slide="0" id="inicio">
+            <div class="slide-background parallax-bg">
+                <video class="parallax-video" autoplay muted loop playsinline>
+                    <source src="./assets/video/fondo.mp4" type="video/mp4">
+                </video>
+            </div>
+            <div class="slide-overlay"></div>
+            
+            <div class="slide-content">
+                <div class="studio-brand fade-in-up">
+                    <img src="./assets/images/logos/logo1.png" alt="Logo Estudios Umbra" class="studio-logo">
+                    <h1 class="studio-name">Estudios Umbra</h1>
+                </div>
+                
+                <p class="studio-tagline fade-in-up delay-1">Creando Experiencias Inmersivas con Propósito</p>
+                
+                <div class="project-intro fade-in-up delay-2">
+                    <span class="intro-label">Te presentamos nuestro primer proyecto:</span>
+                    <h2 class="project-title">La Noche del Huerto</h2>
+                    <p class="project-description">Una experiencia de interacción natural en realidad virtual</p>
+                </div>
+                
+                <div class="slide-indicator">
+                    <span>Slide 1 de 4</span>
+                </div>
+                
+                <button class="cta-button fade-in-up delay-3" onclick="document.getElementById('nextSlide').click()">
+                    <span class="button-text">Descubre Nuestro Proyecto</span>
+                    <span class="button-icon">→</span>
+                </button>
+                
+                <div class="scroll-hint fade-in-up delay-4">
+                    <span class="mouse">
+                        <span class="wheel"></span>
+                    </span>
+                    <p>Desliza para explorar</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="carousel-slide" data-slide="1" id="principios">
+            <div class="slide-background"></div>
+            <div class="slide-overlay"></div>
+            
+            <div class="slide-content">
+                <div class="slide-indicator">
+                    <span>Slide 2 de 4</span>
+                </div>
+                
+                <h2 class="slide-title-animate">Un Diseño Centrado en la Experiencia</h2>
+                
+                <div class="grid-principios">
+                    <article class="principio-card animate-card">
+                        <div class="card-icon">👁️</div>
+                        <h3>Visibilidad y Feedback</h3>
+                        <p>El estado del juego siempre es claro. El sol comunica el tiempo y las hojas de las plantas muestran el daño, mientras cada acción recibe una respuesta visual y auditiva inmediata.</p>
+                        <div class="card-example">
+                            <strong>Ejemplo:</strong> Las plantas cambian de color cuando necesitan agua
+                        </div>
+                        <span class="principle-badge">Principio de Usabilidad</span>
+                    </article>
+                    
+                    <article class="principio-card animate-card delay-1">
+                        <div class="card-icon">🤲</div>
+                        <h3>Mapeo Natural y Asequibilidad</h3>
+                        <p>Tus manos son el control. El mapeo 1:1 entre el movimiento real y el virtual crea la interacción más intuitiva posible, con objetos que invitan a ser usados.</p>
+                        <div class="card-example">
+                            <strong>Ejemplo:</strong> Agarras la regadera como lo harías en la vida real
+                        </div>
+                        <span class="principle-badge">Mapeo Natural</span>
+                    </article>
+                    
+                    <article class="principio-card animate-card delay-2">
+                        <div class="card-icon">🛡️</div>
+                        <h3>Restricción y Prevención de Errores</h3>
+                        <p>Al limitar las acciones a las tareas esenciales, guiamos al usuario y prevenimos errores, garantizando una experiencia fluida y sin frustración.</p>
+                        <div class="card-example">
+                            <strong>Ejemplo:</strong> Solo puedes regar cuando tienes la regadera llena
+                        </div>
+                        <span class="principle-badge">Prevención</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="carousel-slide" data-slide="2" id="proceso">
+            <div class="slide-background"></div>
+            <div class="slide-overlay"></div>
+            
+            <div class="slide-content">
+                <div class="slide-indicator">
+                    <span>Slide 3 de 4</span>
+                </div>
+                
+                <!-- TÍTULO Y SEPARADOR (FUERA DEL GRID) -->
+                <h2 class="slide-title-animate">De la Idea al Prototipo</h2>
+                <hr>
+                
+                <!-- CONTENEDOR GRID CON LOS 5 HITOS -->
+                <div class="proceso-timeline">
+                    
+                    <article class="proceso-card animate-card" data-step="1">
+                        <div class="card-marker">
+                            <span class="check-icon">✓</span>
+                        </div>
+                        <span class="card-number">01</span>
+                        <h4>Concepto</h4>
+                        <div class="card-image">
+                            <img src="./assets/images/screenshots/1.png" alt="Ideas iniciales" loading="lazy">
+                        </div>
+                        <button class="expand-btn">Ver →</button>
+                    </article>
+                    
+                    <article class="proceso-card animate-card delay-1" data-step="2">
+                        <div class="card-marker">
+                            <span class="check-icon">✓</span>
+                        </div>
+                        <span class="card-number">02</span>
+                        <h4>Bocetos</h4>
+                        <div class="card-image">
+                            <img src="./assets/images/screenshots/2.jpeg" alt="Bocetos" loading="lazy">
+                        </div>
+                        <button class="expand-btn">Ver →</button>
+                    </article>
+                    
+                    <article class="proceso-card animate-card delay-2" data-step="3">
+                        <div class="card-marker">
+                            <span class="check-icon">✓</span>
+                        </div>
+                        <span class="card-number">03</span>
+                        <h4>Maqueta</h4>
+                        <div class="card-image">
+                            <img src="./assets/images/screenshots/3.jpeg" alt="Diorama" loading="lazy">
+                        </div>
+                        <button class="expand-btn">Ver →</button>
+                    </article>
+                    
+                    <article class="proceso-card animate-card delay-3" data-step="4">
+                        <div class="card-marker">
+                            <span class="check-icon">✓</span>
+                        </div>
+                        <span class="card-number">04</span>
+                        <h4>Prototipo</h4>
+                        <div class="card-image">
+                            <img src="./assets/images/screenshots/4.jpeg" alt="VR" loading="lazy">
+                        </div>
+                        <button class="expand-btn">Ver →</button>
+                    </article>
+                    
+                    <article class="proceso-card current animate-card delay-4" data-step="5">
+                        <div class="card-marker active">
+                            <span class="pulse-icon">⚡</span>
+                        </div>
+                        <span class="card-number current-badge">05</span>
+                        <h4>Final</h4>
+                        <div class="progress-indicator">
+                            <div class="mini-progress-bar">
+                                <div class="mini-progress-fill" style="width: 75%"></div>
+                            </div>
+                            <span class="progress-label">75%</span>
+                        </div>
+                        <button class="expand-btn">Ver →</button>
+                    </article>
+                </div>
+                
+                <div class="proceso-modal" id="procesoModal">
+                    <div class="modal-overlay"></div>
+                    <div class="modal-content">
+                        <button class="modal-close">×</button>
+                        <div class="modal-body">
+                            <span class="modal-number" id="modalNumber"></span>
+                            <h3 id="modalTitle"></h3>
+                            <div class="modal-image" id="modalImage"></div>
+                            <p class="modal-description" id="modalDescription"></p>
+                            <div class="modal-info">
+                                <span id="modalDuration"></span> · <span id="modalTeam"></span>
+                            </div>
+                            <div class="modal-progress" id="modalProgress" style="display: none;">
+                                <div class="progress-bar">
+                                    <div class="progress-fill" id="modalProgressBar"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="carousel-slide" data-slide="3" id="equipo">
+            <div class="slide-background"></div>
+            <div class="slide-overlay"></div>
+            
+            <div class="slide-content">
+                <div class="slide-indicator">
+                    <span>Slide 4 de 4</span>
+                </div>
+                
+                <h2 class="slide-title-animate">Equipo</h2>
+                
+                <div class="equipo-container">
+                    <article class="team-card animate-card">
+                        <div class="team-header">
+                            <span class="avatar-icon">👨‍💻</span>
+                            <div class="team-info">
+                                <h3>Diego</h3>
+                                <p class="team-role">Dev VR</p>
+                            </div>
+                        </div>
+                        <div class="team-skills">
+                            <span class="skill-chip">🎮 Roblox</span>
+                            <span class="skill-chip">💻 Lua</span>
+                            <span class="skill-chip">🥽 VR</span>
+                        </div>
+                        <div class="team-actions">
+                            <a href="mailto:diego@example.com" class="action-btn primary-action">✉️</a>
+                            <a href="https://github.com/diego" target="_blank" class="action-btn secondary-action">💻</a>
+                        </div>
+                    </article>
+                    
+                    <article class="team-card animate-card delay-1">
+                        <div class="team-header">
+                            <span class="avatar-icon">👨‍🎨</span>
+                            <div class="team-info">
+                                <h3>Sergio</h3>
+                                <p class="team-role">UX Designer</p>
+                            </div>
+                        </div>
+                        <div class="team-skills">
+                            <span class="skill-chip">🎮 Roblox</span>
+                            <span class="skill-chip">💻 Lua</span>
+                            <span class="skill-chip">🎨 UX</span>
+                        </div>
+                        <div class="team-actions">
+                            <a href="mailto:sergio@example.com" class="action-btn primary-action">✉️</a>
+                            <a href="https://github.com/sergio" target="_blank" class="action-btn secondary-action">💻</a>
+                        </div>
+                    </article>
+                </div>
+                
+                <div class="project-info animate-card delay-2">
+                    <div class="info-card">
+                        <span class="info-icon">📅</span>
+                        <span>Ene 2024</span>
+                    </div>
+                    <div class="info-card">
+                        <span class="info-icon">🎯</span>
+                        <span>En Desarrollo</span>
+                    </div>
+                    <div class="info-card">
+                        <span class="info-icon">🏫</span>
+                        <span>IHC</span>
+                    </div>
+                </div>
+
+                <div class="footer-bottom animate-card delay-3">
+                    <div class="footer-logo">
+                        <img src="./assets/images/logos/logo1.png" alt="Logo" class="footer-logo-img">
+                        <span>La Noche del Huerto</span>
+                    </div>
+                    <p class="footer-copy">© 2025 Proyecto IHC</p>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <div class="toast" id="toast"></div>
+    <script src="js/main.js"></script>
+</body>
+</html>

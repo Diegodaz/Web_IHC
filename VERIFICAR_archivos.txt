@@ -1,0 +1,36 @@
+CHECKLIST DE VERIFICACIÓN:
+
+✅ Paso 1: Limpiar main.js
+   - Abrir: js/main.js
+   - Debe tener EXACTAMENTE 145 líneas
+   - Si tiene más de 145 líneas, está duplicado
+
+✅ Paso 2: Limpiar index.html
+   - Abrir: index.html  
+   - Debe terminar en la línea 423 con </html>
+   - Si tiene más líneas, borrar todo después de </html>
+
+✅ Paso 3: Verificar que funcione
+   - Abrir con Live Server
+   - Presionar F12 (consola del navegador)
+   - Debe aparecer: "🎮 Iniciando..." y "✅ Listo"
+   - Click en flecha derecha → debe cambiar de slide
+
+✅ Paso 4: Verificar errores
+   - En VS Code no debe haber errores rojos
+   - En la consola del navegador no debe haber errores rojos
+   - Los archivos NO deben tener código duplicado
+
+ESTRUCTURA DE CARPETAS CORRECTA:
+IHC/
+├── index.html (423 líneas)
+├── test.html (archivo de prueba, puedes borrarlo)
+├── css/
+│   └── styles.css
+├── js/
+│   └── main.js (145 líneas)
+└── assets/
+    └── images/
+
+Si después de esto sigue sin funcionar, abre la consola del navegador
+(F12) y copia los mensajes que aparezcan.
